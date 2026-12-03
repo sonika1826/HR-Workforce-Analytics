@@ -1,0 +1,11 @@
+Dataset Name: IBM HR Analytics Employee Attrition & Performance
+
+Source: Kaggle
+
+Dataset Author: Pavan Subhasht
+
+Dataset URL:
+https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
+
+Purpose:
+Used for educational and portfolio purposes to build an interactive HR Workforce Analytics Dashboard using Microsoft Power BI.
