@@ -34,7 +34,7 @@ The dashboard explores employee attrition across:
 
 ## Dashboard Preview
 
-![HR Workforce Analytics Dashboard][HR_Workforce Dashboard.png)
+![HR Workforce Analytics Dashboard](HR_Workforce%20Dashboard.png)
 
 ## Dataset
 The dataset was downloaded from Kaggle.
