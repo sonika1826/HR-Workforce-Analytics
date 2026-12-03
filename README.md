@@ -32,6 +32,10 @@ The dashboard explores employee attrition across:
 - Data cleaning and transformation using Power Query
 - DAX measures for workforce metrics
 
+## Dashboard Preview
+
+![HR Workforce Analytics Dashboard](Dashboard_Screenshot.png)
+
 ## Dataset
 The dataset was downloaded from Kaggle.
 
